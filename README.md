@@ -1,20 +1,287 @@
-<h1 align="center">Hi 👋, I'm Lakshya Pandey</h1>
-<h3 align="center">A passionate Software developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lakshyapandey3&label=Profile%20views&color=0e75b6&style=flat" alt="lakshyapandey3" /> </p>
+<div align="center">
 
+# Lakshya Pandey
 
+### AI ENGINEER · GENERATIVE AI · LLM APPLICATIONS
 
-- 📫 How to reach me **lakshyapandey327@gmail.com**
+**Building intelligent applications through AI engineering, retrieval systems and agentic workflows.**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/lakshyapandey--" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/lakshyapandey--" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/lakshya_pandey/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/lakshya_pandey/" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/https://www.geeksforgeeks.org/profile/lakshyapap4ex" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="https://www.geeksforgeeks.org/profile/lakshyapap4ex" height="30" width="40" /></a>
-</p>
+<br/>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+<a href="https://github.com/LakshyaPandey3">
+  <img src="https://img.shields.io/badge/GitHub-LakshyaPandey3-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/lakshyapandey--/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:lakshyapandey327@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
+<br/><br/>
 
+</div>
+
+---
+
+## 01 — INTRODUCTION
+
+I'm Lakshya, an AI Engineer focused on building practical applications powered by Large Language Models, Retrieval-Augmented Generation, and multi-agent systems.
+
+I enjoy working across the AI engineering lifecycle — from designing retrieval architectures and integrating models to developing backend services, evaluating system behavior, and deploying applications.
+
+My goal is to build AI systems that are not only functional, but also reliable, useful, and thoughtfully engineered.
+
+## 02 — PROFESSIONAL SUMMARY
+
+My engineering work centers around three areas:
+
+| Focus | What I Build |
+|---|---|
+| **LLM Application Engineering** | Applications integrating language models, prompts, embeddings, and external tools |
+| **Retrieval & Knowledge Systems** | Document ingestion, vector search, RAG pipelines, and evidence-grounded generation |
+| **Agentic AI Systems** | Multi-agent workflows, orchestration, tool integration, and human-in-the-loop processes |
+
+I approach AI development as software engineering: architecture, implementation, testing, evaluation, and deployment all matter.
+
+## 03 — TECHNICAL EXPERTISE
+
+<div align="center">
+
+| AI & Generative AI | Retrieval Engineering | Agentic Systems |
+|:---:|:---:|:---:|
+| LLM Applications | RAG Architecture | Multi-Agent Workflows |
+| Prompt Engineering | Embeddings | LangGraph |
+| Model Integration | Semantic Search | Tool Calling |
+| Model Evaluation | Vector Retrieval | MCP Integration |
+
+| Backend Engineering | Data & Storage | Cloud & DevOps |
+|:---:|:---:|:---:|
+| FastAPI | PostgreSQL | AWS |
+| Django | MySQL | Amazon Bedrock |
+| REST APIs | MongoDB | Amazon S3 |
+| Pydantic | Qdrant / Pinecone | Docker & CI/CD |
+
+</div>
+
+## 04 — TECHNOLOGY STACK
+
+<div align="center">
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+
+<br/><br/>
+
+**AI & BACKEND**
+
+<img src="https://skillicons.dev/icons?i=fastapi,django,react" />
+
+<br/><br/>
+
+**DATABASES & INFRASTRUCTURE**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,docker,aws,git,github" />
+
+<br/><br/>
+
+**AI ECOSYSTEM**
+
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Pinecone-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
+
+</div>
+
+## 05 — FEATURED PROJECTS
+
+<div align="center">
+
+### SELECTED ENGINEERING WORK
+
+*Four projects demonstrating different areas of AI and software engineering.*
+
+</div>
+
+### 01. PurpleLotus — AI Support Assistant
+
+**RAG Engineering · Evidence-Grounded Generation · AI Evaluation**
+
+An AI support assistant that retrieves information from company knowledge-base documents and generates evidence-grounded answers with source references.
+
+- Developed a PDF ingestion, chunking, embedding, and indexing pipeline.
+- Integrated Qdrant, FastEmbed, and Groq.
+- Implemented retrieval experiments, query processing, and source-aware generation.
+- Added insufficient-evidence handling and citation validation.
+- Built automated testing and generation-security evaluations.
+
+**Evaluation highlights:** 179 automated tests passed; 6/6 defined generation-security evaluation cases passed.
+
+`Python` `FastAPI` `Qdrant` `FastEmbed` `Groq` `Pytest`
+
+[Repository](https://github.com/LakshyaPandey3/a-companys-example-sample-ai-support-assistant-rag-ai-response-engineering-component)
+
+[Live Application](https://purplelotus-ai-support-assistant.onrender.com)
+
+---
+
+### 02. ATLAS — Enterprise AI Knowledge Workspace
+
+**Enterprise RAG · LangGraph · AWS Bedrock**
+
+An enterprise-oriented AI knowledge workspace that transforms organizational documents into searchable, context-aware knowledge.
+
+- Implemented document ingestion and processing workflows.
+- Integrated Amazon S3 for document storage.
+- Used Amazon Bedrock for embeddings and LLM inference.
+- Integrated Pinecone for vector retrieval.
+- Built LangGraph-based orchestration.
+- Implemented guardrails, conversation memory, audit events, and human approval workflows.
+
+`Python` `FastAPI` `LangGraph` `AWS Bedrock` `Pinecone` `PostgreSQL`
+
+[Repository](https://github.com/LakshyaPandey3/ATLAS-Enterprise-AI-)
+
+---
+
+### 03. TripMate AI — Multi-Agent Travel Planner
+
+**Agentic AI · Workflow Orchestration · External Integrations**
+
+A multi-agent travel planning application that coordinates specialized agents to generate personalized travel plans.
+
+- Designed agent workflows using LangGraph.
+- Integrated external travel research services.
+- Built a FastAPI backend and interactive web interface.
+- Implemented PostgreSQL-based conversation persistence.
+- Used Docker for application execution.
+
+`Python` `LangGraph` `LangChain` `FastAPI` `PostgreSQL` `Docker`
+
+[Repository](https://github.com/LakshyaPandey3/TripMate-AI-A-Multi-Agent-Travel-Planner-with-LangGraph)
+
+[Live Application](https://tripmate-ai-a-multi-agent-travel-planner-rs5s.onrender.com)
+
+---
+
+### 04. myAiPA — AI Personal Assistant
+
+**Full-Stack Development · AI-Powered Application**
+
+A personal assistant application built around the idea of making personalized digital assistance more accessible.
+
+- Developed a full-stack application from concept to deployment.
+- Built a React-based user interface.
+- Developed backend functionality and AI integrations.
+- Designed the experience around planning, organizing, and reflection.
+
+`React` `JavaScript` `Python` `Full-Stack Development`
+
+[Repository](https://github.com/LakshyaPandey3/myAiPA)
+
+[Live Application](https://my-ai-pa.vercel.app)
+
+---
+
+## 06 — TECHNICAL AREAS OF INTEREST
+
+My current areas of technical exploration include:
+
+- Advanced Retrieval-Augmented Generation architectures.
+- Retrieval quality, reranking, and context optimization.
+- LLM evaluation, reliability, and response grounding.
+- Multi-agent orchestration and autonomous workflows.
+- Model Context Protocol (MCP) and tool integration.
+- AI application security and guardrails.
+- Scalable AI backends and cloud infrastructure.
+
+## 07 — CURRENTLY WORKING ON
+
+- Deepening my understanding of production-oriented AI engineering.
+- Improving retrieval and evaluation strategies for LLM applications.
+- Exploring agentic architectures and intelligent tool-using systems.
+- Strengthening deployment, testing, and backend engineering practices.
+
+## 08 — ENGINEERING APPROACH
+
+<div align="center">
+
+| 01 | DESIGN |
+|:---:|---|
+| 02 | IMPLEMENT |
+| 03 | TEST & EVALUATE |
+| 04 | DEPLOY |
+| 05 | ITERATE & IMPROVE |
+
+</div>
+
+I believe good AI engineering goes beyond getting a model to generate an answer.
+
+It involves designing the right architecture, grounding outputs in reliable information, evaluating behavior, handling failure cases, and building systems that can be maintained and improved.
+
+## 09 — GITHUB STATISTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LakshyaPandey3&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LakshyaPandey3&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+## 10 — CONTRIBUTION STREAK
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=LakshyaPandey3&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+## 11 — CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshyaPandey3&theme=github-compact&hide_border=true" />
+
+</div>
+
+## 12 — CERTIFICATIONS & CONTINUOUS LEARNING
+
+I continuously work on strengthening my understanding of AI engineering, software development, and emerging AI technologies through practical implementation and technical study.
+
+*Verified certifications can be added here as they are completed.*
+
+## 13 — GITHUB ACHIEVEMENTS
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=LakshyaPandey3&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+## 14 — LET'S CONNECT
+
+<div align="center">
+
+I'm interested in connecting with people building intelligent applications, Generative AI systems, and the next generation of AI-powered software.
+
+<br/>
+
+<a href="https://github.com/LakshyaPandey3">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/lakshyapandey--/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:lakshyapandey327@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail" />
+</a>
+
+<br/><br/>
+
+**Building · Experimenting · Evaluating · Improving**
+
+</div>
