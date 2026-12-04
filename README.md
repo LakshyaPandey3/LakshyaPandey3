@@ -257,13 +257,17 @@ I continuously work on strengthening my understanding of AI engineering, softwar
 
 *Verified certifications can be added here as they are completed.*
 
-## 13 — GITHUB ACHIEVEMENTS
+
+## 13 — ENGINEERING HIGHLIGHTS
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=LakshyaPandey3&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Profile Trophies" />
+**Building and shipping AI applications**
+
+`RAG Systems` · `Multi-Agent Workflows` · `LLM Applications` · `Backend Engineering`
 
 </div>
+
 
 ## 14 — LET'S CONNECT
 
