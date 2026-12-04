@@ -223,12 +223,14 @@ I believe good AI engineering goes beyond getting a model to generate an answer.
 
 It involves designing the right architecture, grounding outputs in reliable information, evaluating behavior, handling failure cases, and building systems that can be maintained and improved.
 
+
 ## 09 — GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=LakshyaPandey3&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LakshyaPandey3&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=LakshyaPandey3&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LakshyaPandey3&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
 
 </div>
 
@@ -236,7 +238,7 @@ It involves designing the right architecture, grounding outputs in reliable info
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=LakshyaPandey3&theme=github-dark-blue&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=LakshyaPandey3&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -244,9 +246,10 @@ It involves designing the right architecture, grounding outputs in reliable info
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=LakshyaPandey3&theme=github-compact&hide_border=true" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=LakshyaPandey3&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity Graph" />
 
 </div>
+
 
 ## 12 — CERTIFICATIONS & CONTINUOUS LEARNING
 
@@ -258,7 +261,7 @@ I continuously work on strengthening my understanding of AI engineering, softwar
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=LakshyaPandey3&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" />
+<img src="https://github-profile-trophy.vercel.app/?username=LakshyaPandey3&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Profile Trophies" />
 
 </div>
 
